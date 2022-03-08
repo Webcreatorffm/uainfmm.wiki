@@ -12,9 +12,11 @@ Welcome to the uainfmm wiki!
 
 Громадяни України можуть в’їжджати в Німеччину без візи та перебувати тут до 90 днів без дозволу на проживання. Це безвізове короткочасне перебування може бути продовжено ще на 90 днів після реєстрації (реєстрації) з посвідкою на проживання через виняткову ситуацію. Все, що вам потрібно, це біометричний паспорт. Оскільки ви є громадянином України з біометричним паспортом або шенгенською візою і перебуваєте в Німеччині на законних підставах, вам не потрібно спочатку реєструватися в органах влади або подавати заяву про надання притулку.
 
-## Some of my Markdown elements aren't highlighted
+## Центр допомоги у Франкфурті
 
-`language-markdown` parses your Markdown document; it does not directly color the different elements. This is done by the syntax-theme you are using. There's a good chance that your syntax-theme doesn't support all the different elements that `language-markdown` recognizes. You can ask the author of the theme to add better support for `language-markdown`, or [add styles to your custom stylesheet](http://flight-manual.atom.io/using-atom/sections/basic-customization/#style-tweaks). You can also try one of the tried and tested syntax-themes featured above. If you can't get it to work, feel free to [open an issue](https://github.com/burodepeper/language-markdown/issues/new/), and I'll see what I can do.
+Місто Франкфурт оприлюднило інформацію для біженців, які прибувають сюди. Йдеться про телефон гарячої лінії, а також про координати для тих, хто прибуває вночі.
+Біженці з України або їхні родичі та друзі у Франкфурті в майбутньому зможуть дізнатися більше про допомогу міста за допомогою гарячої лінії. За телефоном 069/212-48444 працівники офісу молоді та соціальної допомоги дадуть відповідь на запитання щодо проживання та інших варіантів підтримки в місті
+З працівниками можна зв’язатися особисто з 8:00 до 18:00 за номером. Після цього часу відтворюється запис з  з інформацією про ночівлю. Ті, хто шукає захисту, можуть також особисто прийти до спеціальної служби у справах біженців та іноземців за адресою Mainzer Landstraße 291. Співробітники там знайдуть дах над головою, нададуть інформацію про фінансову підтримку та піклуються про екстренне медичне страхування. Графік роботи з понеділка по п’ятницю з 8:00 до 11:30 та у понеділок, вівторок і четвер з 13:00 до 15:00.
 
 ## Which elements of Markdown are supported?
 
