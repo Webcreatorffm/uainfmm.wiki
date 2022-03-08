@@ -1,22 +1,16 @@
 Welcome to the uainfmm wiki!
 # Frequently Asked Questions
 
-- [Spell-check doesn't work; how do I enable it?](#spell-check-doesnt-work-how-do-i-enable-it)
+- [В'їзд: віза та право на проживання](#В'їзд: віза та право на проживання)
 - [Some of my Markdown elements aren't highlighted](#some-of-my-markdown-elements-arent-highlighted)
 - [Which elements of Markdown are supported?](#which-elements-of-markdown-are-supported)
 - [Autocompletion doesn't work](#autocompletion-doesnt-work)
 - [Syntax-highlighting is broken after uninstall](#syntax-highlighting-is-broken-after-uninstall)
 - [Trailing whitespace is automatically removed, but I don't want that](#trailing-whitespace-is-automatically-removed-but-i-dont-want-that)
 
-## Spell-check doesn't work; how do I enable it?
+## В'їзд: віза та право на проживання
 
-The core-package `spell-check` doesn't scan documents in the `text.md` by default. You can easily add this yourself:
-
-- Open the Atom settings, and find the Packages tab
-- Search for the `spell-check` package; you can find it under the Core Packages
-- Open the settings for `spell-check`
-- Append `text.md` to the list of grammars (make sure the scopes are comma-separated)
-- Reload Atom to make sure the updated settings take effect
+Громадяни України можуть в’їжджати в Німеччину без візи та перебувати тут до 90 днів без дозволу на проживання. Це безвізове короткочасне перебування може бути продовжено ще на 90 днів після реєстрації (реєстрації) з посвідкою на проживання через виняткову ситуацію. Все, що вам потрібно, це біометричний паспорт. Оскільки ви є громадянином України з біометричним паспортом або шенгенською візою і перебуваєте в Німеччині на законних підставах, вам не потрібно спочатку реєструватися в органах влади або подавати заяву про надання притулку.
 
 ## Some of my Markdown elements aren't highlighted
 
