@@ -6,7 +6,7 @@ Welcome to the uainfmm wiki!
 - [Транспортування](#Транспортування)
 - [Проживання у Франкфурті: дозвіл на роботу, заява про надання притулку та «тимчасовий захищений статус»](#Проживання-у-Франкфурті-дозвіл-на роботу-заява-про-надання-притулку-та-тимчасовий-захищений-статус)
 - [Ситуація з коронавірусом у Франкфурті: послуги з вакцинації та тестування](#Ситуація-з-коронавірусом-у-Франкфурті-послуги-з-вакцинації-та тестування)
-- [Trailing whitespace is automatically removed, but I don't want that](#trailing-whitespace-is-automatically-removed-but-i-dont-want-that)
+- [Консульські Питання](#Консульські-Питання)
 
 ## В'їзд: віза та право на проживання
 
@@ -71,25 +71,9 @@ Impfpraxis Frankfurt
 
 
 
+## Консульські Питання
 
-
-
-
-
-++++ For questions regarding Ukrainian passports and documents contact the Consulate ++++
+For questions regarding Ukrainian passports and documents contact the Consulate ++++
 Contact Phone:069 29720920
 Website: https://www.facebook.com/gcfrankfurt/
 Adress: Vilbeler Str. 29, 60313 Frankfurt am Main
-
-
-## Trailing whitespace is automatically removed, but I don't want that
-
-By default, Atom removes all trailing whitespace when a file is saved. You can disable it by setting the following flag in your `config.cson` for the `.md.text` scope. For more background, see [#115](https://github.com/burodepeper/language-markdown/issues/115).
-
-```coffee
-'*':
-  # all current config
-'.md.text':
-  whitespace:
-    removeTrailingWhitespace: false
-```
