@@ -1,8 +1,8 @@
 Welcome to the uainfmm wiki!
 # Frequently Asked Questions
 
-- [В'їзд: віза та право на проживання](#В'їзд: віза та право на проживання)
-- [Some of my Markdown elements aren't highlighted](#some-of-my-markdown-elements-arent-highlighted)
+- [В'їзд: віза та право на проживання](#В'їзд-віза-та-право-на-проживання)
+- [Центр допомоги у Франкфурті](#Центр-допомоги-у-Франкфурті)
 - [Which elements of Markdown are supported?](#which-elements-of-markdown-are-supported)
 - [Autocompletion doesn't work](#autocompletion-doesnt-work)
 - [Syntax-highlighting is broken after uninstall](#syntax-highlighting-is-broken-after-uninstall)
